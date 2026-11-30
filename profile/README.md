@@ -5,7 +5,7 @@ Website: https://animatronix.dev
 
 # Animatronix Ecosystem
 
-![Animatronix Ecosystem](./hero-banner.png)
+![Animatronix Ecosystem](../assets/hero-banner.png)
 
 > Bringing characters to life, one brick at a time.
 
